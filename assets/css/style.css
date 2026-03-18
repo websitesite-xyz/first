@@ -1,0 +1,82 @@
+		*{
+ margin : 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body {
+    margin: 20px; 
+    background-color: oldlace;
+    word-break: keep-all;
+}
+
+h1 {
+    font-size: 20pt;
+    font-weight: normal;
+    color: royalblue;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+li::marker {
+    content: "❀ ";
+}
+
+.indent {
+    margin-left: 20px;
+}
+
+.pink {
+    color: pink;
+}
+
+
+p {
+    margin-bottom: 50px;
+    line-height: 17pt;
+}
+
+p:hover {
+    background-color: yellow;
+}
+
+.green {
+    color: forestgreen;
+}
+
+a {
+    color: tomato;
+}
+
+a:hover {
+    letter-spacing: 20pt;
+}
+
+img {
+    display: block;
+    margin: auto;
+    width: 30%;
+    border: dotted 3px limegreen;
+}
+
+img:hover {
+    border: dotted 3px dodgerblue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
